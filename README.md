@@ -59,9 +59,9 @@ This project focuses on building a machine learning model to predict fire alarms
 
 ---
 
-## 🚀 How to Run
 
-### 1. Clone the repository
-```bash
-git clone <your-repo-url>
-cd <project-folder>
+## 👨‍💻 Author
+- Ahmed Mousa Mousa
+
+
+
